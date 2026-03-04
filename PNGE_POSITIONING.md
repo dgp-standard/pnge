@@ -86,7 +86,7 @@ PNGE's value derives from its principles, not from any particular implementation
 
 ## Governance Relationship
 
-DeAlgo's internal governance (FDG, DIP, RHP, FDP-FORK) ensures:
+DeAlgo's internal governance framework ensures:
 - DeAlgo remains compliant with PNGE requirements
 - DeAlgo contributes responsibly to PNGE ecosystem
 - DeAlgo does not capture or control PNGE development

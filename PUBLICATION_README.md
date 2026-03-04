@@ -16,7 +16,6 @@ PNGE exists as a public standard independent of any vendor, implementation, or c
 
 This repository contains **documentation only**:
 
-* **DEALGO_DOCTRINE.md** - Foundational principles and system philosophy
 * **PNGE_STANDARD.md** - Technical standard definition and compliance requirements  
 * **PNGE_REGULATORY_COMPANION.md** - Regulatory translation for non-technical audiences
 
@@ -76,7 +75,6 @@ Documents in this repository follow semantic versioning for content changes:
 * **Patch version** (X.Y.Z) - Editorial corrections with no meaning changes
 
 **Current Versions**:
-* DEALGO_DOCTRINE.md - v1.0.0
 * PNGE_STANDARD.md - v1.0.0  
 * PNGE_REGULATORY_COMPANION.md - v1.0.0
 
