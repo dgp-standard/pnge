@@ -192,4 +192,18 @@ The standard prioritizes **verifiable governance over system performance**.
 
 ---
 
+## Companion Standards
+
+PNGE is the governance layer in a composable governance stack. Each layer is independent and can be adopted alone.
+
+| Standard | Purpose | Repository |
+|----------|---------|------------|
+| **PNGE** | How to govern — authority hierarchy, refusal semantics, protocol supremacy | This repository |
+| **[DSI](https://github.com/dgp-standard/dsi)** | How to measure — scoring formula, verdict taxonomy, action classification | [dgp-standard/dsi](https://github.com/dgp-standard/dsi) |
+| **[SSI](https://github.com/dgp-standard/ssi)** | How to prove — hash-chained records, cryptographic provenance, tamper detection | [dgp-standard/ssi](https://github.com/dgp-standard/ssi) |
+
+No layer requires another. Each adds a dimension of governance assurance.
+
+---
+
 **STATUS: DRAFT — HARDENED STANDARD CANDIDATE**
